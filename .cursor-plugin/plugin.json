@@ -36,6 +36,5 @@
     "localization",
     "mcp"
   ],
-  "mcpServers": "./mcp.json",
-  "skills": "./skills/"
+  "mcpServers": "./mcp.json"
 }
