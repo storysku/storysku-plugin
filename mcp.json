@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "storysku": {
+      "type": "http",
+      "url": "https://api.storysku.ai/api/v1/storysku/mcp"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "storysku",
+  "version": "2.2.0",
+  "description": "All-in-one AI video and image creation platform via remote MCP. Swap characters in videos with HappyWan Video Edit, generate clips with Veo 3.1, Kling Video, and Seedance 2.5, create studio images with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext, build listing sets, and localize creatives with locked credit quotes.",
+  "author": {
+    "name": "Storysku",
+    "email": "support@storysku.ai",
+    "url": "https://storysku.ai"
+  },
+  "homepage": "https://storysku.ai/mcp",
+  "repository": "https://github.com/storysku/storysku-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://storysku.ai/privacy-policy",
+  "keywords": [
+    "storysku",
+    "ai video",
+    "video editing",
+    "character swap",
+    "ai image",
+    "product photography",
+    "listing images",
+    "image translation",
+    "localization",
+    "mcp"
+  ],
+  "mcpServers": {
+    "storysku": {
+      "type": "http",
+      "url": "https://api.storysku.ai/api/v1/storysku/mcp"
+    }
+  }
+}
