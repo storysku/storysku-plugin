@@ -17,7 +17,7 @@ Natural-language entrypoint for Storysku. Treat the live Storysku MCP tool schem
 
 ```
 /storysku Swap the character in my uploaded clip using a reference photo with HappyWan Video Edit
-/storysku Generate a 5s 9:16 product video from my hero shot using Veo 3.1 or Kling Video
+/storysku Generate a 5s 9:16 product video from my hero shot using Seedance 2.6 or Kling 4.5
 /storysku Turn this product photo into a 6-shot Amazon listing image set
 /storysku Translate the text in my product images into Japanese, German, and French
 /storysku Show my recent Storysku generations and downloads
