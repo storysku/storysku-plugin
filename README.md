@@ -10,7 +10,7 @@ Connects directly to the remote Storysku MCP server (`https://api.storysku.ai/ap
   ```bash
   git clone https://github.com/storysku/storysku-plugin.git
   mkdir -p ~/.cursor/plugins/local/storysku
-  cp -R storysku-plugin/.cursor-plugin storysku-plugin/commands storysku-plugin/skills storysku-plugin/assets storysku-plugin/mcp.json storysku-plugin/README.md storysku-plugin/LICENSE ~/.cursor/plugins/local/storysku/.
+  cp -R storysku-plugin/.cursor-plugin storysku-plugin/commands storysku-plugin/assets storysku-plugin/mcp.json storysku-plugin/README.md storysku-plugin/LICENSE ~/.cursor/plugins/local/storysku/.
   ```
 - **Claude Code**:
   ```bash
@@ -30,10 +30,6 @@ Connects directly to the remote Storysku MCP server (`https://api.storysku.ai/ap
   ```bash
   grok plugin install storysku/storysku-plugin --trust
   ```
-- **Agent Skills CLI**:
-  ```bash
-  npx skills add storysku/storysku-plugin
-  ```
 
 ## Try `/storysku`
 
@@ -42,14 +38,6 @@ Connects directly to the remote Storysku MCP server (`https://api.storysku.ai/ap
 - `/storysku Turn this product photo into a 6-shot Amazon listing image set`
 - `/storysku Translate the text in my product images into Japanese, German, and French`
 - `/storysku How many credits do I have left?`
-
-## Included Skills
-
-- `video-character-swap`: Replace characters, pets, products, or outfits in existing video clips using HappyWan Video Edit.
-- `listing-motion-ad`: Animate static product hero photos into short video ads.
-- `marketplace-photo-rescue`: Improve and adapt product images for marketplace listings.
-- `seasonal-campaign-refresh`: Refresh campaign creatives for seasonal promotions.
-- `sku-global-launch`: Localize product images and listing sets for multi-market launches.
 
 ## MCP Configuration
 
