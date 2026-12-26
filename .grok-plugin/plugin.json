@@ -1,7 +1,7 @@
 {
   "name": "storysku",
   "version": "2.2.0",
-  "description": "All-in-one AI video and image creation platform via remote MCP. Swap characters in videos with HappyWan Video Edit, generate clips with Veo 3.1, Kling Video, and Seedance 2.5, create studio images with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext, build listing sets, and localize creatives with locked credit quotes.",
+  "description": "All-in-one AI video and image creation platform via remote MCP. Swap characters in videos with HappyWan Video Edit, generate clips with Seedance 2.6, Kling 4.5, Muse Video 2, PixVerse V7, and Veo 3.1, create studio images with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext, build listing sets, and localize creatives with locked credit quotes.",
   "author": {
     "name": "Storysku",
     "email": "support@storysku.ai",

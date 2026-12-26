@@ -1,6 +1,6 @@
 # Storysku
 
-All-in-one AI video and image creation platform for coding and AI assistants. Edit videos and swap characters with HappyWan Video Edit, generate clips with Veo 3.1, Kling Video, and Seedance 2.5, create studio images with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext, build e-commerce listing sets, and localize creatives with locked credit quotes before anything runs.
+All-in-one AI video and image creation platform for coding and AI assistants. Edit videos and swap characters with HappyWan Video Edit, generate clips with Seedance 2.6, Kling 4.5, Muse Video 2, PixVerse V7, and Veo 3.1, create studio images with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext, build e-commerce listing sets, and localize creatives with locked credit quotes before anything runs.
 
 Connects directly to the remote Storysku MCP server (`https://api.storysku.ai/api/v1/storysku/mcp`). Sign in with your Storysku account through OAuth; no API key is needed.
 
@@ -34,7 +34,7 @@ Connects directly to the remote Storysku MCP server (`https://api.storysku.ai/ap
 ## Try `/storysku`
 
 - `/storysku Swap the character in my uploaded clip using a reference photo with HappyWan Video Edit`
-- `/storysku Generate a 5s 9:16 product video from my hero shot using Veo 3.1 or Kling Video`
+- `/storysku Generate a 5s 9:16 product video from my hero shot using Seedance 2.6 or Kling 4.5`
 - `/storysku Turn this product photo into a 6-shot Amazon listing image set`
 - `/storysku Translate the text in my product images into Japanese, German, and French`
 - `/storysku How many credits do I have left?`
