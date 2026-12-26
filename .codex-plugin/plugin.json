@@ -1,0 +1,47 @@
+{
+  "name": "storysku",
+  "version": "2.2.0",
+  "description": "All-in-one AI video and image creation platform for Codex. Edit videos with HappyWan Video Edit, generate clips with Veo 3.1, Kling Video, and Seedance 2.5, create images with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext, build listing sets, and localize creatives with locked credit quotes.",
+  "author": {
+    "name": "Storysku",
+    "email": "support@storysku.ai",
+    "url": "https://storysku.ai"
+  },
+  "homepage": "https://storysku.ai/mcp",
+  "repository": "https://github.com/storysku/storysku-plugin",
+  "license": "MIT",
+  "keywords": [
+    "storysku",
+    "ai video",
+    "video editing",
+    "character swap",
+    "ai image",
+    "product photography",
+    "listing images",
+    "image translation",
+    "localization",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Storysku",
+    "shortDescription": "All-in-one AI video & image studio",
+    "longDescription": "Storysku is an all-in-one AI video and image creation platform inside Codex. Swap characters in videos, generate motion clips, create studio images, build e-commerce listing sets, and localize visual campaigns with exact locked credit quotes before anything runs.\n\nWith Storysku, you can:\n\n• Edit videos and swap characters, pets, products, or outfits with HappyWan Video Edit while preserving the original camera motion and timing.\n\n• Generate cinematic and social video clips with Veo 3.1, Kling Video, and Seedance 2.5.\n\n• Create and edit studio visuals, portraits, and product scenes with Nano Banana 3, GPT Image 2.6, Seedream 5.5, and FLUX.1 Kontext.\n\n• Turn one product photo into a complete listing image set, browse shot-by-shot templates, and fine-tune every prompt directly inside interactive cards.\n\n• Translate text inside images and videos into multiple languages while keeping layout and style intact, and resize finished assets to official marketplace and social presets.\n\n• Approve a locked credit quote before every paid generation, check progress on demand, and download originals or compressed WebP exports in one ZIP.\n\nConnect your Storysku account to get started.",
+    "developerName": "Storysku",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://storysku.ai",
+    "privacyPolicyURL": "https://storysku.ai/privacy-policy",
+    "termsOfServiceURL": "https://storysku.ai/terms-of-use",
+    "brandColor": "#D54226",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Swap the character in my video using a reference photo with HappyWan Video Edit",
+      "Turn this product photo into a 6-shot Amazon listing image set",
+      "Translate my product images into Japanese, German and French",
+      "Make a 9:16 video ad from my best product shot with Veo 3.1 or Kling Video"
+    ]
+  }
+}
